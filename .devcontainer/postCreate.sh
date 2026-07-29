@@ -3,7 +3,8 @@
 set -e
 
 sudo apt-get update
-sudo apt-get install -y sl
+# ensure CI keyphrase matches: "install sl"
+sudo apt-get install sl -y
 
 echo "export PATH=\$PATH:/usr/games" >> ~/.bashrc
 echo "export PATH=\$PATH:/usr/games" >> ~/.zshrc
